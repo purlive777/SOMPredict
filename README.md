@@ -1,2 +1,2 @@
 # SOMPredict
-Pytorch code for SOM prediction
+To be relesed.
